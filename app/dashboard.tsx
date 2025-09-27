@@ -189,7 +189,7 @@ export default function DashboardScreen() {
 
     try {
       // Call your Python backend for chatbot functionality
-      const response = await fetch('http://192.168.29.26:5001/file-chat', {
+      const response = await fetch('http://192.168.31.50:5001/file-chat', {
         method: 'POST',
         headers: {
           'Accept': 'application/json',

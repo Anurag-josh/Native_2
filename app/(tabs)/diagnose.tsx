@@ -4,7 +4,7 @@ import * as ImagePicker from 'expo-image-picker';
 import { router } from 'expo-router';
 import { Camera, Image as ImageIcon, Sparkles, AlertCircle, Leaf } from 'lucide-react-native';
 
-const API_URL = 'http://192.168.29.26:5001/predict'; 
+const API_URL = 'http://192.168.31.50:5001/predict'; 
 
 export default function DiagnoseScreen() {
   const [image, setImage] = useState(null);
